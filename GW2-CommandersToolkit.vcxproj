@@ -75,9 +75,9 @@
       <EnableUAC>false</EnableUAC>
     </Link>
     <PreBuildEvent>
-      <Command>CALL "$(SolutionDir)Scripts\version.bat" "$(ProjectDir)."
+      <Command>CALL "$(SolutionDir)Scripts\version.bat" "$(ProjectDir)src"
 
-CALL "$(SolutionDir)Scripts\remoteurl.bat" "$(ProjectDir)."</Command>
+CALL "$(SolutionDir)Scripts\remoteurl.bat" "$(ProjectDir)src"</Command>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -104,9 +104,9 @@ CALL "$(SolutionDir)Scripts\remoteurl.bat" "$(ProjectDir)."</Command>
       <EnableUAC>false</EnableUAC>
     </Link>
     <PreBuildEvent>
-      <Command>CALL "$(SolutionDir)Scripts\version.bat" "$(ProjectDir)."
+      <Command>CALL "$(SolutionDir)Scripts\version.bat" "$(ProjectDir)src"
 
-CALL "$(SolutionDir)Scripts\remoteurl.bat" "$(ProjectDir)."</Command>
+CALL "$(SolutionDir)Scripts\remoteurl.bat" "$(ProjectDir)src"</Command>
     </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>
